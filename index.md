@@ -55,6 +55,15 @@ Hi (你好)！ I am currently a 2nd-year Ph.D. student at the [University of Sci
 <span class='anchor' id='publications'></span>
 # 📝 Publications
 
+<div class="paper-box"><div class="paper-box-image"><img src="/images/OPO_pipeline.png" alt="Observation Policy Optimization (OPO) framework"></div><div class="paper-box-text" markdown="1">
+### [Learning Where to Look: Observation Policy Optimization for Thinking with Images](https://arxiv.org/abs/2611.04943)
+Junfeng Wang, Jiawei Liu, **Yongchao Xu (co-first author)**, Tao Jiang, Jiangbo Ai, Jin Zhang, Chong Wang, Qixing Zhang.  
+*Conference on Neural Information Processing Systems (NeurIPS)*, 2026.  
+<a class="paper-link-badge" href="https://arxiv.org/pdf/2611.04943"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a> <a class="paper-link-badge" href="https://github.com/Yann0122/Observation-Policy-Optimization"><i class="fas fa-code" aria-hidden="true"></i> Code</a>
+
+We propose Observation Policy Optimization to improve visual evidence acquisition through uncertainty-guided observation branching and evidence-localized advantage attribution.
+</div></div>
+
 <div class="paper-box"><div class="paper-box-image"><img src="/images/DMGDA.png" alt="DMGDA pipeline"></div><div class="paper-box-text" markdown="1">
 ### [Mining the Potential of Rehearsal Mechanism for VLM-based Class Incremental Learning](https://iccvm.org/2026/files/papers/9.pdf)
 Sen Tao, Jiawei Liu, **Yongchao Xu**, Guangxi Wan, Peng Zeng.  
