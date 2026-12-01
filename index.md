@@ -25,7 +25,9 @@ Hi (你好)！ I am currently a 2nd-year Ph.D. student at the [University of Sci
 <div class="news-scroll compact-section">
 <ul>
   <li><em>2026.12</em>: 🎉 One paper on self-evolving memory for LLM agents (co-first author) was accepted by <a href="https://aaai.org/aaai-conference/"><strong>AAAI 2027</strong></a>.</li>
-  <li><em>2026.09</em>: 🎉 Three papers were accepted by <a href="https://neurips.cc/"><strong>NeurIPS 2026</strong></a>.</li>
+  <li><em>2026.09</em>: 🎉 One paper on open-vocabulary HOI detection (first author) was accepted by <a href="https://neurips.cc/"><strong>NeurIPS 2026</strong></a>.</li>
+  <li><em>2026.09</em>: 🎉 One paper on thinking with images (co-first author) was accepted by <a href="https://neurips.cc/"><strong>NeurIPS 2026</strong></a>.</li>
+  <li><em>2026.09</em>: 📚 One paper on weakly supervised point cloud segmentation (fifth author) was accepted by <a href="https://neurips.cc/"><strong>NeurIPS 2026</strong></a>.</li>
   <li><em>2026.04</em>: 📚 One paper on VLM-based class incremental learning (third author) was accepted by <a href="https://iccvm.org/2026/files/papers/9.pdf"><strong>CVM 2026</strong></a>.</li>
   <li><em>2026.02</em>: 🎉 One paper on open-vocabulary HOI detection (first author) was accepted by <a href="https://cvpr.thecvf.com/"><strong>CVPR 2026 (highlight)</strong></a>.</li>
   <li><em>2026.01</em>: 📚 One paper on active prompt learning (fifth author) was accepted by <a href="https://iclr.cc/"><strong>ICLR 2026</strong></a>.</li>
@@ -57,12 +59,21 @@ Hi (你好)！ I am currently a 2nd-year Ph.D. student at the [University of Sci
 # 📝 Publications
 
 <div class="paper-box"><div class="paper-box-image"><img src="/images/CoEvo-Mem_pipeline.png" alt="CoEvo-Mem retrieval policy and memory bank co-evolution framework"></div><div class="paper-box-text" markdown="1">
-### [CoEvo-Mem: Co-Evolving Retrieval Policy and Memory Bank for LLM Agents](/files/CoEvo-Mem_AAAI2027.pdf)
+### [CoEvo-Mem: Co-Evolving Retrieval Policy and Memory Bank for LLM Agents](https://arxiv.org/abs/2608.01739)
 Bowen Ye, **Yongchao Xu (co-first author)**, Zhijian Li, Xiang Yin, Junkai Ma, Wenzhao Li.  
 *AAAI Conference on Artificial Intelligence (AAAI)*, 2027.  
-<a class="paper-link-badge" href="/files/CoEvo-Mem_AAAI2027.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>
+<a class="paper-link-badge" href="https://arxiv.org/pdf/2608.01739"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>
 
 We propose CoEvo-Mem, a closed-loop framework that co-evolves retrieval policies and relational memory banks through alternating updates for long-term LLM agents.
+</div></div>
+
+<div class="paper-box"><div class="paper-box-image"><img src="/images/RRL-HOI_pipeline.png" alt="RRL-HOI reflective reinforcement learning framework"></div><div class="paper-box-text" markdown="1">
+### [RRL-HOI: Reflective Reinforcement Learning for Open-Vocabulary HOI Detection](https://openreview.net/forum?id=0ETD6EefF3)
+**Yongchao Xu**, Junfeng Wang, Jiawei Liu, Yufei Zheng, Sen Tao, Tao Jiang, Jiangbo Ai, Jin Zhang, Zheng-Jun Zha.  
+*Conference on Neural Information Processing Systems (NeurIPS)*, 2026.  
+<a class="paper-link-badge" href="https://openreview.net/pdf?id=0ETD6EefF3"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a> <a class="paper-link-badge" href="https://github.com/xuyongchao-bot/RRL-HOI"><i class="fas fa-code" aria-hidden="true"></i> Code</a>
+
+We propose RRL-HOI, a novel reflective reinforcement learning framework that uses GRPO to optimize executable reflection policies in Multimodal Large Language Models (MLLMs), enabling them to verify and revise predictions for open-vocabulary HOI detection.
 </div></div>
 
 <div class="paper-box"><div class="paper-box-image"><img src="/images/OPO_pipeline.png" alt="Observation Policy Optimization (OPO) framework"></div><div class="paper-box-text" markdown="1">
@@ -71,7 +82,16 @@ Junfeng Wang, Jiawei Liu, **Yongchao Xu (co-first author)**, Tao Jiang, Jiangbo 
 *Conference on Neural Information Processing Systems (NeurIPS)*, 2026.  
 <a class="paper-link-badge" href="https://arxiv.org/pdf/2611.04943"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a> <a class="paper-link-badge" href="https://github.com/Yann0122/Observation-Policy-Optimization"><i class="fas fa-code" aria-hidden="true"></i> Code</a>
 
-We propose Observation Policy Optimization to improve visual evidence acquisition through uncertainty-guided observation branching and evidence-localized advantage attribution.
+We propose Observation Policy Optimization, a novel reinforcement learning algorithm that teaches Multimodal Large Language Models (MLLMs) where to look when thinking with images through uncertainty-guided observation branching and evidence-localized advantage attribution.
+</div></div>
+
+<div class="paper-box"><div class="paper-box-image"><img src="/images/PARI_pipeline.png" alt="PARI policy-driven active residual intervention framework"></div><div class="paper-box-text" markdown="1">
+### [PARI: Policy-Driven Active Residual Intervention for Weakly Supervised Point Cloud Segmentation](https://openreview.net/forum?id=4COCLKO8xE)
+Wenhao Gao, Sen Tao, Jiawei Liu, Jiwei Feng, **Yongchao Xu**, Junfeng Wang, Tao Jiang, Jiangbo Ai, Jin Zhang, Zheng-Jun Zha.  
+*Conference on Neural Information Processing Systems (NeurIPS)*, 2026.  
+<a class="paper-link-badge" href="https://openreview.net/pdf?id=4COCLKO8xE"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>
+
+We propose PARI, a novel policy-driven active residual intervention framework that uses PPO to learn where to intervene and context-aware residual refinement to correct high-risk predictions while preserving reliable ones for weakly supervised point cloud segmentation.
 </div></div>
 
 <div class="paper-box"><div class="paper-box-image"><img src="/images/DMGDA.png" alt="DMGDA pipeline"></div><div class="paper-box-text" markdown="1">
