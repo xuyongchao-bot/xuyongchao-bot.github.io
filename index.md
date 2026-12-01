@@ -24,6 +24,7 @@ Hi (你好)！ I am currently a 2nd-year Ph.D. student at the [University of Sci
 
 <div class="news-scroll compact-section">
 <ul>
+  <li><em>2026.12</em>: 🎉 One paper on self-evolving memory for LLM agents (co-first author) was accepted by <a href="https://aaai.org/aaai-conference/"><strong>AAAI 2027</strong></a>.</li>
   <li><em>2026.09</em>: 🎉 Three papers were accepted by <a href="https://neurips.cc/"><strong>NeurIPS 2026</strong></a>.</li>
   <li><em>2026.04</em>: 📚 One paper on VLM-based class incremental learning (third author) was accepted by <a href="https://iccvm.org/2026/files/papers/9.pdf"><strong>CVM 2026</strong></a>.</li>
   <li><em>2026.02</em>: 🎉 One paper on open-vocabulary HOI detection (first author) was accepted by <a href="https://cvpr.thecvf.com/"><strong>CVPR 2026 (highlight)</strong></a>.</li>
@@ -54,6 +55,15 @@ Hi (你好)！ I am currently a 2nd-year Ph.D. student at the [University of Sci
 
 <span class='anchor' id='publications'></span>
 # 📝 Publications
+
+<div class="paper-box"><div class="paper-box-image"><img src="/images/CoEvo-Mem_pipeline.png" alt="CoEvo-Mem retrieval policy and memory bank co-evolution framework"></div><div class="paper-box-text" markdown="1">
+### [CoEvo-Mem: Co-Evolving Retrieval Policy and Memory Bank for LLM Agents](/files/CoEvo-Mem_AAAI2027.pdf)
+Bowen Ye, **Yongchao Xu (co-first author)**, Zhijian Li, Xiang Yin, Junkai Ma, Wenzhao Li.  
+*AAAI Conference on Artificial Intelligence (AAAI)*, 2027.  
+<a class="paper-link-badge" href="/files/CoEvo-Mem_AAAI2027.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>
+
+We propose CoEvo-Mem, a closed-loop framework that co-evolves retrieval policies and relational memory banks through alternating updates for long-term LLM agents.
+</div></div>
 
 <div class="paper-box"><div class="paper-box-image"><img src="/images/OPO_pipeline.png" alt="Observation Policy Optimization (OPO) framework"></div><div class="paper-box-text" markdown="1">
 ### [Learning Where to Look: Observation Policy Optimization for Thinking with Images](https://arxiv.org/abs/2611.04943)
