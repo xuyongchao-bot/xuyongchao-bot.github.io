@@ -24,7 +24,7 @@ Hi (你好)！ I am currently a 2nd-year Ph.D. student at the [University of Sci
 
 <div class="news-scroll compact-section">
 <ul>
-  <li><em>2026.12</em>: 🎉 <a href="https://arxiv.org/abs/2610.10183"><strong>VideoEvolve</strong></a>, our work on self-evolving agents for long video understanding (first author), was accepted by <a href="https://iclr.cc/"><strong>ICLR</strong></a>.</li>
+  <li><em>2026.12</em>: 🎉 One paper on self-evolving agents for long video understanding (first author) was accepted by <a href="https://iclr.cc/"><strong>ICLR 2027</strong></a>.</li>
   <li><em>2026.12</em>: 🎉 One paper on self-evolving memory for LLM agents (co-first author) was accepted by <a href="https://aaai.org/aaai-conference/"><strong>AAAI 2027</strong></a>.</li>
   <li><em>2026.09</em>: 🎉 One paper on open-vocabulary HOI detection (first author) was accepted by <a href="https://neurips.cc/"><strong>NeurIPS 2026</strong></a>.</li>
   <li><em>2026.09</em>: 🎉 One paper on thinking with images (co-first author) was accepted by <a href="https://neurips.cc/"><strong>NeurIPS 2026</strong></a>.</li>
@@ -59,13 +59,13 @@ Hi (你好)！ I am currently a 2nd-year Ph.D. student at the [University of Sci
 <span class='anchor' id='publications'></span>
 # 📝 Publications
 
-<div class="paper-box"><div class="paper-box-text" style="width: 100%; max-width: 100%; padding-left: 0;" markdown="1">
+<div class="paper-box"><div class="paper-box-image"><img src="/images/VideoEvolve_pipeline.png" alt="VideoEvolve memory and retrieval co-evolution framework"></div><div class="paper-box-text" markdown="1">
 ### [VideoEvolve: Co-Evolving Memory and Retrieval for Long Video Understanding](https://arxiv.org/abs/2610.10183)
-**Yongchao Xu**, Bowen Ye, Jiefeng Gan, Junkai Ma, Wenzhao Li, Sen Tao, Yi Wei, Jiawei Liu.<br>
-*International Conference on Learning Representations (ICLR)*, accepted.<br>
-<a class="paper-link-badge" href="https://arxiv.org/abs/2610.10183">arXiv</a> <a class="paper-link-badge" href="https://arxiv.org/pdf/2610.10183"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>
+**Yongchao Xu**, Bowen Ye, Jiefeng Gan, Junkai Ma, Wenzhao Li, Sen Tao, Yi Wei, Jiawei Liu.  
+*International Conference on Learning Representations (ICLR)*, 2027.  
+<a class="paper-link-badge" href="https://arxiv.org/pdf/2610.10183"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>
 
-VideoEvolve jointly improves video memory and retrieval through alternating agentic reinforcement learning, using bottleneck-aware and capability-aware feedback to support long video understanding.
+We propose VideoEvolve, a self-evolving framework that co-evolves memory construction and retrieval through alternating agentic reinforcement learning, guided by bottleneck-aware and capability-aware feedback for long video understanding.
 </div></div>
 
 <div class="paper-box"><div class="paper-box-image"><img src="/images/CoEvo-Mem_pipeline.png" alt="CoEvo-Mem retrieval policy and memory bank co-evolution framework"></div><div class="paper-box-text" markdown="1">
